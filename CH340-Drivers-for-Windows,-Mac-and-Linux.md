@@ -7,4 +7,5 @@ Download the [Windows CH340 Driver](https://sparks.gogo.co.nz/assets/_site_/down
 Unzip the file
 Run the installer which you unzipped
 In the Arduino IDE when the CH340 is connected you will see a COM Port in the Tools > Serial Port menu, the COM number for your device may vary depending on your system.
-![](https://www.anakkendali.com/2020/04/14/download-and-install-driver-ch341ser-mac-and-windows/)
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwpwDxP46OlMg7P1ZOUSIdGcaDqECWsF7pZ8y2TqWZlebAVfoUYPdp_-PHAdVMzZcNWEM&usqp=CAU)
